@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AddCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CustomerDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DepositForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReportsForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ViewCustomers.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="WithdrawForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
